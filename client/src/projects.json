@@ -1,0 +1,90 @@
+[
+  {
+    "id": "ahmed-safa",
+    "title": "أحمد صفا",
+    "subtitle": "شخصية ومحتوى سيارات",
+    "category": "محتوى بصري",
+    "description": "تصميمات سوشيال ميديا بتقدّم محتوى السيارات بشكل قوي وواضح، مع حضور بصري متناسق يعكس شخصية أحمد صفا.",
+    "images": [
+      "/projects/ahmed-safa-01.webp",
+      "/projects/ahmed-safa-02.webp",
+      "/projects/ahmed-safa-03.webp",
+      "/projects/ahmed-safa-04.webp",
+      "/projects/ahmed-safa-05.webp",
+      "/projects/ahmed-safa-06.webp"
+    ],
+    "coverImage": "/projects/ahmed-safa-01-thumb.webp"
+  },
+  {
+    "id": "mini-me",
+    "title": "ميني مي",
+    "subtitle": "حملة منتجات عناية",
+    "category": "حملات إعلانية",
+    "description": "حملة مرحة لمنتجات العناية والجمال، بألوان وردية وتكوينات بتخلّي المنتج هو بطل كل تصميم.",
+    "images": [
+      "/projects/mini-me-01.webp",
+      "/projects/mini-me-02.webp",
+      "/projects/mini-me-03.webp",
+      "/projects/mini-me-04.webp",
+      "/projects/mini-me-05.webp"
+    ],
+    "coverImage": "/projects/mini-me-01-thumb.webp"
+  },
+  {
+    "id": "dr-ahmed-hamed",
+    "title": "د. أحمد وحامد البياسي",
+    "subtitle": "محتوى طبي وتوعية",
+    "category": "محتوى بصري",
+    "description": "تصميمات توعوية للمجال الطبي تجمع بين الرسالة الواضحة والصورة الهادية، مع الحفاظ على طابع احترافي وقريب من الناس.",
+    "images": [
+      "/projects/dr-ahmed-hamed-01.webp",
+      "/projects/dr-ahmed-hamed-02.webp",
+      "/projects/dr-ahmed-hamed-03.webp",
+      "/projects/dr-ahmed-hamed-04.webp",
+      "/projects/dr-ahmed-hamed-05.webp"
+    ],
+    "coverImage": "/projects/dr-ahmed-hamed-01-thumb.webp"
+  },
+  {
+    "id": "hampton",
+    "title": "هامبتون",
+    "subtitle": "هوية ومحتوى للضيافة الفاخرة",
+    "category": "هوية بصرية",
+    "description": "اتجاه بصري راقٍ لعلامة في مجال الضيافة، يركّز على تفاصيل المساحات والخامات والإحساس بالفخامة الهادية.",
+    "images": [
+      "/projects/hampton-01.webp",
+      "/projects/hampton-02.webp",
+      "/projects/hampton-03.webp",
+      "/projects/hampton-04.webp",
+      "/projects/hampton-05.webp",
+      "/projects/hampton-06.webp",
+      "/projects/hampton-07.webp",
+      "/projects/hampton-08.webp",
+      "/projects/hampton-09.webp"
+    ],
+    "coverImage": "/projects/hampton-07-thumb.webp"
+  },
+  {
+    "id": "zest",
+    "title": "زيست",
+    "subtitle": "حملة مطعم وبراند أكل",
+    "category": "هوية بصرية",
+    "description": "عالم بصري جريء لمطعم زيست، من محتوى السوشيال ميديا للعروض والمنتجات، بألوان وطاقة تفتح النفس.",
+    "images": [
+      "/projects/zest-01.webp",
+      "/projects/zest-02.webp",
+      "/projects/zest-03.webp",
+      "/projects/zest-04.webp",
+      "/projects/zest-05.webp",
+      "/projects/zest-06.webp",
+      "/projects/zest-07.webp",
+      "/projects/zest-08.webp",
+      "/projects/zest-09.webp",
+      "/projects/zest-10.webp",
+      "/projects/zest-11.webp",
+      "/projects/zest-12.webp",
+      "/projects/zest-13.webp"
+    ],
+    "coverImage": "/projects/zest-01-thumb.webp"
+  }
+]
